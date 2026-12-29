@@ -29,11 +29,13 @@ jobs:
         with:
           gradle-version: '8.9'
 
+      - name: Install Android SDK
+        uses: android-actions/setup-android@v3
+
       - name: Extract project
         run: |
           mkdir source
-          
-         unzip -q ROBLOX_VISUALIZER_Part2_Android_Studio.zip -d source
+          unzip -q ROBLOX_VISUALIZER_Part2_Android_Studio.zip -d source
 
       - name: Build APK
         run: |

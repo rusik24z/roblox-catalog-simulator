@@ -32,7 +32,8 @@ jobs:
       - name: Extract project
         run: |
           mkdir source
-          unzip -q ROBLOX_VISUALIZER_Part1_Android_Studio.zip -d source
+          
+         unzip -q ROBLOX_VISUALIZER_Part2_Android_Studio.zip -d source
 
       - name: Build APK
         run: |

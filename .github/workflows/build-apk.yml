@@ -1,20 +1,17 @@
 name: Build ROBLOX VISUALIZER APK
 
-"on":
+on:
 workflow_dispatch:
 push:
 branches:
 - main
-
-permissions:
-contents: read
 
 jobs:
 build:
 runs-on: ubuntu-latest
 
 steps:
-  - name: Checkout repository
+  - name: Checkout
     uses: actions/checkout@v4
 
   - name: Setup Java

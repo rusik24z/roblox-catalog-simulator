@@ -1,6 +1,6 @@
 name: Build ROBLOX VISUALIZER APK
 
-on:
+"on":
 workflow_dispatch:
 push:
 branches:
@@ -14,10 +14,10 @@ build:
 runs-on: ubuntu-latest
 
 steps:
-  - name: Get project files
+  - name: Checkout repository
     uses: actions/checkout@v4
 
-  - name: Install Java
+  - name: Setup Java
     uses: actions/setup-java@v4
     with:
       distribution: temurin
@@ -30,7 +30,7 @@ steps:
 
   - name: Extract Part 16
     run: |
-      mkdir source
+      mkdir -p source
       unzip -q ROBLOX_VISUALIZER_Part16_Android_Studio.zip -d source
 
   - name: Build APK
